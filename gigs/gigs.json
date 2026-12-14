@@ -5262,6 +5262,35 @@
   {
     "eventType": "show",
     "eventName": "",
+    "date": "2026-12-12T19:00:00Z",
+    "location": {
+      "venue": "Zerox",
+      "city": "Newcastle",
+      "country": "England"
+    },
+    "artists": [
+      {
+        "name": "Oakenthrone",
+        "role": "headliner"
+      },
+      {
+        "name": "Aubzagl",
+        "role": "support"
+      },
+      {
+        "name": "Hiraeth",
+        "role": "support"
+      }
+    ],
+    "ticket": {
+      "ticketType": "General Admission",
+      "price": 0,
+      "currency": "£"
+    }
+  },
+  {
+    "eventType": "show",
+    "eventName": "",
     "date": "2027-01-23T18:00:00Z",
     "location": {
       "venue": "Co-op Live",
